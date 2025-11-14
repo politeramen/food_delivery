@@ -1,0 +1,14 @@
+<div *ngIf="loading">Loading restaurants…</div>
+<div class="restaurant-card" *ngFor="let r of restaurants">
+  <img [src]="r.image" alt="{{ r.name }}" class="restaurant-img">
+
+  <div class="restaurant-info">
+    <h3>{{ r.name }}</h3>
+    <p class="rating">Rating: {{ r.rating | starRating }}</p>
+    <a [routerLink]="['/menu', r.id]" class="btn">View Menu</a>
+  </div>
+</div>
+
+
+
+

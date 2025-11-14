@@ -1,0 +1,8 @@
+/* src/app/cart/cart.css */
+.cart-table{ width:100%; border-collapse:collapse; margin-bottom:12px; }
+th, td{ text-align:left; padding:8px; border-bottom:1px solid #eee; }
+.qty{ padding:0 8px; display:inline-block; min-width:24px; text-align:center; }
+button{ cursor:pointer; }
+.summary{ display:flex; justify-content:space-between; align-items:center; }
+.actions button{ margin-left:8px; padding:8px 12px; border-radius:6px; }
+.ghost{ background:transparent; border:1px solid #ccc; }

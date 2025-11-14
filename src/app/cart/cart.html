@@ -1,0 +1,29 @@
+<!-- src/app/cart/cart.html -->
+<h2>Cart</h2>
+<div *ngIf="(items?.length ?? 0) === 0">Your cart is empty.</div>
+<table *ngIf="items?.length" class="cart-table">
+  <thead>
+    <tr><th>Item</th><th>Qty</th><th>Price</th><th>Subtotal</th><th></th></tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let it of items">
+      <td>{{ it.name }}</td>
+      <td>
+        <button (click)="changeQty(it, it.qty - 1)">-</button>
+        <span class="qty">{{ it.qty }}</span>
+        <button (click)="changeQty(it, it.qty + 1)">+</button>
+      </td>
+      <td>₹{{ it.price | number:'1.2-2' }}</td>
+      <td>₹{{ (it.price * it.qty) | number:'1.2-2' }}</td>
+      <td><button (click)="remove(it.id)">Remove</button></td>
+    </tr>
+  </tbody>
+</table>
+
+<div *ngIf="items?.length" class="summary">
+  <div>Total: <strong>₹{{ total | number:'1.2-2' }}</strong></div>
+  <div class="actions">
+    <button (click)="checkout()">Checkout</button>
+    <button class="ghost" (click)="clear()">Clear Cart</button>
+  </div>
+</div>

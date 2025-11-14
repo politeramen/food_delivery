@@ -1,12 +1,19 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { RouterOutlet, RouterModule } from '@angular/router';
+import { CommonModule } from '@angular/common';
+import { CartService } from './services/cart';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  standalone: true,
   templateUrl: './app.html',
-  styleUrl: './app.css'
+  styleUrls: ['./app.css'],
+  imports: [RouterOutlet, RouterModule, CommonModule]
 })
-export class App {
-  protected readonly title = signal('food-delivery');
+export class AppComponent {
+  constructor(private cartService: CartService) {}
+
+  get cartCount(): number {
+    return this.cartService.getItems().length;
+  }
 }

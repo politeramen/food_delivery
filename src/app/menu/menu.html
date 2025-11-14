@@ -1,0 +1,12 @@
+<h2>Menu</h2>
+<button class="back" (click)="goBack()">← Back</button>
+<div *ngIf="loading">Loading menu…</div>
+<div class="menu-grid">
+  <div class="menu-card" *ngFor="let item of menu" appHotDeal [class.hot]="item.isHotDeal">
+  <h3>{{ item.name }}</h3>
+  <p>Price: ₹{{ item.price | number:'1.2-2' }}</p>
+  <button (click)="addToCart(item)">Add to Cart</button>
+  <span *ngIf="item.isHotDeal" class="hot-tag">Hot Deal</span>
+  </div>
+
+</div>

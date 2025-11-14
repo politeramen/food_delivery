@@ -1,0 +1,15 @@
+{
+  "restaurants": [
+    { "id": 1, "name": "Pizza Palace", "rating": 4.5, "image": "pizza.jpg" },
+    { "id": 2, "name": "Burger Hub", "rating": 4.2, "image": "burger.jpg" },
+    { "id": 3, "name": "Sushi World", "rating": 4.8, "image": "sushi.jpg" }
+  ],
+  "menu": [
+    { "id": 1, "restaurantId": 1, "name": "Margherita Pizza", "price": 250, "isHotDeal": true },
+    { "id": 2, "restaurantId": 1, "name": "Pepperoni Pizza", "price": 350, "isHotDeal": false },
+    { "id": 3, "restaurantId": 2, "name": "Cheeseburger", "price": 150, "isHotDeal": true },
+    { "id": 4, "restaurantId": 2, "name": "Fries", "price": 70, "isHotDeal": false },
+    { "id": 5, "restaurantId": 3, "name": "California Roll", "price": 300, "isHotDeal": true },
+    { "id": 6, "restaurantId": 3, "name": "Salmon Nigiri", "price": 350, "isHotDeal": false }
+  ]
+}

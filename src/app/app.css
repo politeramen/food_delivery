@@ -1,0 +1,7 @@
+/* src/app/app.css */
+:root { --primary:#0d6efd; --accent:#ff5722; }
+.app-header{ display:flex; justify-content:space-between; align-items:center; padding:12px 20px; background:#fff; box-shadow:0 1px 6px rgba(0,0,0,.06); position:sticky; top:0; z-index:10; }
+.brand{ font-weight:700; cursor:pointer; }
+nav a{ margin-left:12px; text-decoration:none; color:#333; }
+.badge{ background:var(--accent); color:white; padding:2px 8px; border-radius:12px; margin-left:6px; font-size:12px; }
+.main{ padding:18px; max-width:980px; margin:16px auto; }
